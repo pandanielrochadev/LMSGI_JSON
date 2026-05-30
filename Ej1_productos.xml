@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Documento que representa el catalo de productos-->
+
+<tiendaOnline>
+    
+    <productos>
+
+        <!-- primer producto -->
+        <producto codigo="P001" disponibilidad="en stock">
+
+            <nombre>Portatil gaming</nombre>
+
+            <descripcion>
+                Portatil gaming con procesador Intel i7
+            </descripcion>
+
+            <precio moneda="EUR">1299.90</precio>
+
+            <categoria>Ordenadores</categoria>
+
+            <imagen>
+                https://www.tiendaonline.com/img/portatil-gaming.jpg
+            </imagen>
+
+        </producto>
+
+        <!--Segundo producto-->
+        <producto codigo="P002" disponibilidad="en stock">
+
+            <nombre>Teclado RGB</nombre>
+
+            <descripcion>
+                Teclado con luces RGB
+            </descripcion>
+
+            <precio moneda="EUR">59.00</precio>
+
+            <categoria>Componentes</categoria>
+
+            <imagen>
+                 https://www.tiendaonline.com/img/teclado-RGB.jpg
+            </imagen>
+
+        </producto>
+
+    </productos>
+
+</tiendaOnline>

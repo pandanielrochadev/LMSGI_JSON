@@ -1,0 +1,108 @@
+{
+    "pokemons" : [
+
+        {
+            "id" : 1,
+            "nombre" : "Bulbasaur",
+            "tipo" : [
+                "planta",
+                "veneno"
+            ],
+            "peso" : {
+                "unidad" : "kg",
+                "valor" : 6.9
+            },
+            "altura" : {
+                "unidad" : "m",
+                "valor" : 0.7
+            },
+            "estadisticas" : {
+                "velocidad" : 3,
+                "fortaleza" : 3,
+                "precision" : 4,
+                "resistencia" : 4
+            },
+            "movimientos" : [
+                {
+                    "nombre" : "Placaje",
+                    "descripcion" : "Es un movimiento de tipo Normal introducido en la primera generación.",
+                    "potencia" : 40,
+                    "contacto" : true
+                },
+
+                {
+                    "nombre" : "Látigo Cepa",
+                    "descripcion" : "Es un movimiento de tipo Planta introducido en la primera generación",
+                    "potencia" : 45,
+                    "contacto" : true
+                }
+            ],
+            "imagen" : "https://www.wikidex.net/wiki/Archivo:Bulbasaur.png",
+            "evoluciones" : [
+                {
+                    "id" : 2,
+                    "nombre" : "Ivysaur",
+                    "nivel_necesario" : 16
+                },
+
+                {
+                    "id" : 3,
+                    "nombre" : "Venusaur",
+                    "nivel_necesario" : 32
+                }
+            ]
+
+        },
+
+        {
+            "id" : 4,
+            "nombre" : "Charmander",
+            "tipo" : [
+                "fuego"
+            ],
+            "peso" : {
+                "unidad" : "Kg",
+                "valor" : 8.5
+            },
+            "altura" : {
+                "unidad" : "m",
+                "valor" : 0.6
+            },
+            "estadisticas" : {
+                "velocidad" : 3,
+                "fortaleza" : 5,
+                "precision" : 4,
+                "resistencia" : 3
+            },
+            "movimientos" : [
+                {
+                    "nombre" : "Placaje",
+                    "descripcion" : "Es un movimiento de tipo Normal introducido en la primera generación.",
+                    "potencia" : 40,
+                    "contacto" : true
+                },
+
+                {
+                    "nombre" : "Lanzallamas",
+                    "descripcion" : "Es un movimiento de tipo Fuego introducido en la primera generación",
+                    "potencia" : 90,
+                    "contacto" : false
+                }
+            ],
+            "imagen" : "https://www.wikidex.net/wiki/Archivo:Charmander.png",
+            "evoluciones" : [
+                {
+                    "id" : 5,
+                    "nombre" : "Charmeleon",
+                    "nivel_necesario" : 16
+                },
+
+                {
+                    "id" : 6,
+                    "nombre" : "Charizard",
+                    "nivel_necesario" : 36
+                }
+            ]
+        }
+    ]
+}
